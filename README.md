@@ -64,4 +64,6 @@
 
 294,510フレームまでは、eikiさんのTAS（元ファイル名 `eiki-dqvi-bestending`）の入力をそのまま使っています。最初のダーマ神殿での転職の途中から分岐します。
 
+https://tasvideos.org/8481S
+
 BK2に記録されている追記数（rerecord count）は、eikiさんの元ファイルの値のままです。
